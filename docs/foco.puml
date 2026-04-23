@@ -1,0 +1,18 @@
+@startuml foco
+
+class Usuario
+
+class Foco {
+    
+    + Encender()
+    + Apagar()
+
+}
+class Estadofoco {
+     - Estadofoco estado 
+}
+
+Usuario o-- Foco
+Foco *-- Estadofoco
+
+@enduml
