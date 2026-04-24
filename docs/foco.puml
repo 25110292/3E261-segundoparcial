@@ -1,4 +1,4 @@
-@startuml foco 
+@startuml Focos
 
 class Usuario 
 Class  Foco{
@@ -8,7 +8,14 @@ Class  Foco{
     LeerEstado() :  Estadofoco
 }
 class Estadofoco
+class Seriefocos{
+    -Foco focos[10]
+    +Mostrarfocos()
+    +EncenderFocos()
+}
 
-Usuario o-- Foco 
+Usuario o-- Foco
 Foco *-- Estadofoco
 Estadofoco --|> Boolenao
+SerieFocos "1"*--"10"Foco
+Usuario o-- SerieFocos
