@@ -7,17 +7,17 @@ private:
 
 public:
     Foco() {
-         this->encendido = true;
+         this->encendido = "-";
     }
    
     ~Foco() {
-        this->encendido = true;
+        this->encendido = "+";
     }
     void Encender (){
-         this->encendido = true;
+         this->encendido = "-";
     }
     void Apagar (){
-         this->encendido = false;
+         this->encendido = "-";
     }
     Estadofoco LeerEstado(){
         return this->encendido;

@@ -1,3 +1,3 @@
 #pragma once 
 
-typedef bool Estadofoco; 
+typedef std::string  Estadofoco; 
