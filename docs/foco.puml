@@ -1,18 +1,14 @@
-@startuml foco
+@startuml foco 
 
-class Usuario
-
-class Foco {
-    
-    + Encender()
-    + Apagar()
-
+class Usuario 
+Class  Foco{
+    -Estadofoco estado 
+    +Encender()
+    +Apagar()
+    LeerEstado() :  Estadofoco
 }
-class Estadofoco {
-     - Estadofoco estado 
-}
+class Estadofoco
 
-Usuario o-- Foco
+Usuario o-- Foco 
 Foco *-- Estadofoco
-
-@enduml
+Estadofoco --|> Boolenao

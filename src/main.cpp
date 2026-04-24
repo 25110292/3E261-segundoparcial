@@ -1,10 +1,17 @@
+#include <iostream>
+#include <Foco.hpp>
 
 int main(int argc, char const *argv[])
 {
-    while (condition)
-    {
-        /* code */
-    }
     
+  
+        Foco foquito;
+        foquito.Apagar();
+
+        std::cout
+        <<"Estado Foco:"
+        << foquito.LeerEstado()
+        <<std::endl;
+   
     return 0;
 }
