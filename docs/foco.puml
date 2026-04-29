@@ -8,6 +8,7 @@ Class  Foco{
     LeerEstado() :  Estadofoco
 }
 class Estadofoco
+
 class Seriefocos{
     -Foco focos[10]
     +Mostrarfocos()
@@ -19,3 +20,5 @@ Foco *-- Estadofoco
 Estadofoco --|> Boolenao
 SerieFocos "1"*--"10"Foco
 Usuario o-- SerieFocos
+
+@enduml
