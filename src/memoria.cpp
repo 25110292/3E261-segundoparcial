@@ -2,10 +2,18 @@
 using namespace std;
 
 
+
+
 int main(int argc, char const *argv[])
 {
+    int * dir; 
+    int*dir=(int*)malloc(4);
+    *dir=7;
+    cout<<malloc(4)<<endl;
+    int*dir2= new int; 
     
-    cout<<"int:"<<sizeof(int)<<endl;
+    
+    /*cout<<"int:"<<sizeof(int)<<endl;
     cout<<"char:"<<sizeof(char)<<endl;
     cout<<"float:"<<sizeof(float)<<endl;
     cout<<"bool:"<<sizeof(bool)<<endl;
@@ -26,7 +34,7 @@ int main(int argc, char const *argv[])
     int* direccion; 
     cout<<direccion<<endl;
     cout<<&direccion<<endl;
-    cout<<*direccion<<endl;
+    cout<<*direccion<<endl;*/
     
     return 0;
 }
